@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="card">
+    <section id="auth-view">
+      <header class="card-header">
+        <h1 id="auth-title">Masuk</h1>
+        <p class="subtitle" id="auth-subtitle">Sesi disimpan lewat cookie HttpOnly di server.</p>
+      </header>
+
+      <div class="tabs" role="tablist">
+        <button type="button" id="tab-login" class="tab active" role="tab" aria-selected="true">Masuk</button>
+        <button type="button" id="tab-register" class="tab" role="tab" aria-selected="false">Daftar</button>
+      </div>
+
+      <form id="auth-form" novalidate>
+        <label class="field">
+          <span>Username</span>
+          <input id="username" name="username" type="text" autocomplete="username" minlength="3" maxlength="32" required>
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input id="password" name="password" type="password" autocomplete="current-password" minlength="8" maxlength="128" required>
+        </label>
+
+        <p id="status-msg" class="status" role="alert" aria-live="polite" hidden></p>
+
+        <button type="submit" id="submit-btn" class="primary-btn">Masuk</button>
+      </form>
+    </section>
+
+    <section id="profile-view" hidden>
+      <header class="card-header">
+        <h1>Sesi Aktif</h1>
+        <p class="subtitle">Masuk sebagai <strong id="profile-username"></strong></p>
+      </header>
+      <button type="button" id="logout-btn" class="secondary-btn">Keluar</button>
+    </section>
+  </main>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

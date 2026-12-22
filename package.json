@@ -1,0 +1,13 @@
+{
+  "name": "secure-login-web",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
